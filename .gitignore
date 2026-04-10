@@ -16,7 +16,6 @@
 /prod-parc-css.txt
 /prod-security-css.txt
 /prod-security-ec2s.csv
-/s3-search-json.py
 /s3-search.py
 /Set-Content
 /ssm-nr-hosts-dryrun.ps1
